@@ -1,0 +1,1 @@
+export const DELIVERY_STATUS = ["pending", "in_progress", "delivered", "cancelled"] as const;

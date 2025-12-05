@@ -1,0 +1,22 @@
+{
+	"name": "delivery-back",
+	"main": "src/index.ts",
+	"migrations_dir": "drizzle",
+	"compatibility_date": "2025-12-05",
+	"observability": {
+		"logs": {
+			"enabled": true,
+			"head_sampling_rate": 1,
+			"invocation_logs": true,
+			"persist": true
+		}
+	},
+	"d1_databases": [
+		{
+			"binding": "delivery_db",
+			"database_name": "delivery-db",
+			"database_id": "63c8dbe6-6e84-4319-9868-cd94bf1fa25f",
+			"remote": true
+		}
+	]
+}
