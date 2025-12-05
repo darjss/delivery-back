@@ -7,6 +7,7 @@
     "deploy": "bunx wrangler deploy --minify src/index.ts",
     "db:push": "bunx drizzle-kit push",
     "db:studio": "bunx drizzle-kit studio",
+    "db:generate": "bunx drizzle-kit generate",
     "db:migrate:local": "bunx wrangler d1 migrations apply delivery_db --local",
     "db:migrate:remote": "bunx wrangler d1 migrations apply delivery_db --remote"
   },
